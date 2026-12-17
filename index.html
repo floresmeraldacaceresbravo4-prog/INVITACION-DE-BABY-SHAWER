@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baby Shower · Valentina</title>
+<meta name="description" content="Baby Shower de Valentina · 20 de marzo · Puerto Maldonado">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="roses tl"></div><div class="roses tr"></div><div class="roses bl"></div><div class="roses br"></div>
+<audio id="music" src="assets/musica.mp3" loop preload="auto"></audio>
+
+<!-- Portada: sobre para abrir -->
+<div id="intro">
+  <div class="seal" role="button" tabindex="0" aria-label="Abrir invitación">
+    <svg class="bfly big" viewBox="0 0 100 80"><use href="#bfly"/></svg>
+    <p class="script glow">Baby Shower</p>
+    <p class="small">Abriendo tu invitación…</p>
+    <div class="load"><span></span></div>
+  </div>
+</div>
+
+<div class="marco" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<main id="app">
+  <section class="slide active" id="inicio">
+    <svg class="bfly big" viewBox="0 0 100 80"><use href="#bfly"/></svg>
+    <h1 class="script bs glow">Baby Shower</h1>
+    <p class="lead">de nuestra pequeña hadita</p>
+    <p class="script name glow">Valentina</p>
+    <div class="orn"></div>
+    <p class="frase">Un pequeño milagro está por llegar</p>
+  </section>
+
+  <section class="slide" id="mensaje">
+    <svg class="bfly" viewBox="0 0 100 80"><use href="#bfly"/></svg>
+    <p class="script title glow">Nuestra hadita</p>
+    <p class="type" data-text="Hay amores que llegan antes de nacer…|Tú, pequeña hadita, ya vives en cada latido de nuestro corazón y en cada sueño que tenemos.|Por eso queremos que las personas que más queremos celebren con nosotros esta dulce espera."></p>
+  </section>
+
+  <section class="slide" id="foto">
+    <div class="polaroid">
+      <img class="wide" src="assets/foto.jpg" alt="Ecografía de Valentina" onerror="this.parentNode.classList.add('nofoto')">
+      <span class="ph script">V</span>
+      <p class="script">Nuestra hadita ya viene</p>
+    </div>
+    <p class="frase">Antes de conocerte, ya te amábamos</p>
+  </section>
+
+  <section class="slide" id="padres">
+    <svg class="bfly" viewBox="0 0 100 80"><use href="#bfly"/></svg>
+    <p class="frase">Con el corazón lleno de ilusión</p>
+    <p class="lead">sus papás</p>
+    <p class="script parents glow">Lucía Fernández &amp; Daniel Quispe</p>
+    <div class="orn"></div>
+    <p class="lead">tienen el honor de invitarte a celebrar la llegada de su princesa, el regalo más hermoso que Dios les ha dado</p>
+  </section>
+
+  <section class="slide" id="papas">
+    <div class="polaroid tilt">
+      <img src="assets/papas.jpg" alt="Lucía y Daniel" onerror="this.parentNode.classList.add('nofoto')">
+      <span class="ph script">L <small>&amp;</small> D</span>
+      <p class="script">Lucía &amp; Daniel</p>
+    </div>
+    <p class="frase">Dos corazones esperando al pequeño corazón que lo cambiará todo</p>
+  </section>
+
+  <section class="slide" id="carta">
+    <div class="carta">
+      <p class="script title glow">Querida Valentina</p>
+      <p>Desde el día en que supimos de ti, nuestra vida se llenó de colores nuevos. Eres nuestra oración respondida y el sueño más dulce que hemos tenido.</p>
+      <p>Prometemos cuidarte, enseñarte a volar y amarte cada día de nuestra vida.</p>
+      <p>Te esperamos con los brazos abiertos y el alma llena de amor.</p>
+      <p class="script firma">Mamá y Papá ♡</p>
+    </div>
+  </section>
+
+  <section class="slide" id="fiesta">
+    <p class="script title glow">Te esperamos</p>
+    <div class="info">
+      <div><b>Fecha</b><span>Sábado 20 de marzo</span></div>
+      <div><b>Hora</b><span>4:00 p. m.</span></div>
+      <div><b>Lugar</b><span>Salón de Eventos “Jardín de Hadas” · Jr. 3 de Mayo 450, esquina con Av. Sinchi Roca · Puerto Maldonado</span></div>
+      <div><b>Lluvia de regalos</b><span>Pañales etapa 1 y 2 ♡</span></div>
+      <div><b>Vestimenta</b><span>Tonos lila, rosa o pastel</span></div>
+    </div>
+    <div class="count" id="count"></div>
+    <p class="frase">Tu presencia será nuestro regalo más bonito</p>
+  </section>
+
+  <section class="slide" id="ubicacion">
+    <p class="script title glow">Ubicación</p>
+    <div class="map"><svg viewBox="0 0 400 300" role="img" aria-label="Mapa: Jr. 3 de Mayo con Av. Sinchi Roca">
+      <rect width="400" height="300" fill="#f7efff"/>
+      <g fill="#e6d4fb"><rect x="20" y="20" width="150" height="90" rx="10"/><rect x="230" y="20" width="150" height="90" rx="10"/><rect x="20" y="170" width="150" height="110" rx="10"/><rect x="230" y="170" width="150" height="110" rx="10"/></g>
+      <g fill="#c9f0d6"><circle cx="300" cy="230" r="34"/><circle cx="80" cy="60" r="22"/></g>
+      <rect x="0" y="125" width="400" height="30" fill="#fff" stroke="#d9a8ff" stroke-width="2"/>
+      <rect x="185" y="0" width="30" height="300" fill="#fff" stroke="#d9a8ff" stroke-width="2"/>
+      <g fill="#7b1fc4" font-family="Georgia,serif" font-size="13" font-weight="bold"><text x="12" y="145">Jr. 3 de Mayo</text><text x="280" y="145">Jr. 3 de Mayo</text>
+      <text transform="translate(205 290) rotate(-90)">Av. Sinchi Roca</text></g>
+      <g class="pin"><path d="M228 118c0-14 11-24 24-24s24 10 24 24c0 18-24 38-24 38s-24-20-24-38z" fill="#ff5fb2" stroke="#fff" stroke-width="3"/><circle cx="252" cy="118" r="9" fill="#fff"/></g>
+      <rect x="250" y="62" width="140" height="26" rx="13" fill="#a646e8"/><text x="320" y="80" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="13">Jardín de Hadas ♡</text>
+    </svg></div>
+    <p class="lead small2">Jr. 3 de Mayo 450, esq. con Av. Sinchi Roca · Puerto Maldonado</p>
+    <p class="frase">Te esperamos con el corazón lleno de alegría</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jr.+3+de+Mayo+y+Av.+Sinchi+Roca+Puerto+Maldonado+Peru">Cómo llegar</a>
+    <button class="btn ghost" id="share">Compartir invitación</button>
+  </section>
+</main>
+
+<nav id="menu" aria-label="Secciones">
+  <button data-go="inicio">Inicio</button>
+  <button data-go="mensaje">Mensaje</button>
+  <button data-go="foto">Foto</button>
+  <button data-go="padres">Papás</button>
+  <button data-go="papas">Foto papás</button>
+  <button data-go="carta">Carta</button>
+  <button data-go="fiesta">Fiesta</button>
+  <button data-go="ubicacion">Ubicación</button>
+</nav>
+<button id="tapmusic">♫ Toca la pantalla para activar la música</button>
+<button id="sound" aria-label="Música">♫</button>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#f7b6cf"/><stop offset="1" stop-color="#d46a96"/></linearGradient>
+    <symbol id="bfly" viewBox="0 0 100 80"><g stroke="#fff" stroke-width="2"><path d="M50 40C30 0 0 5 8 28s30 14 42 12z" fill="url(#wg)"/><path d="M50 40C70 0 100 5 92 28S62 42 50 40z" fill="url(#wg)"/><path d="M50 42C35 50 18 72 30 74s18-18 20-32z" fill="url(#wg2)"/><path d="M50 42C65 50 82 72 70 74S52 56 50 42z" fill="url(#wg2)"/></g><rect x="47.5" y="26" width="5" height="34" rx="2.5" fill="#6b2a8c"/></symbol>
+    <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c58af2"/></linearGradient>
+    <linearGradient id="wg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc4e4"/><stop offset="1" stop-color="#ff6fb7"/></linearGradient>
+    <symbol id="crown" viewBox="0 0 120 70">
+      <path d="M10 58 L4 18 L32 40 L60 6 L88 40 L116 18 L110 58 Z" fill="url(#g)" stroke="#fff" stroke-width="2"/>
+      <rect x="10" y="56" width="100" height="10" rx="3" fill="url(#g)" stroke="#fff" stroke-width="2"/>
+      <circle cx="60" cy="6" r="5" fill="#ff5c9a"/><circle cx="4" cy="18" r="4" fill="#ff5c9a"/><circle cx="116" cy="18" r="4" fill="#ff5c9a"/>
+      <circle cx="60" cy="40" r="7" fill="#ff7bad" stroke="#fff"/><circle cx="34" cy="48" r="4" fill="#fff"/><circle cx="86" cy="48" r="4" fill="#fff"/>
+    </symbol>
+    <radialGradient id="rp" cx=".5" cy=".6" r=".65"><stop offset="0" stop-color="#f6e8ff"/><stop offset=".5" stop-color="#c07cf0"/><stop offset="1" stop-color="#8a2fc9"/></radialGradient>
+    <radialGradient id="rc"><stop offset="0" stop-color="#ffb3dc"/><stop offset="1" stop-color="#e0479a"/></radialGradient>
+    <symbol id="rose" viewBox="-50 -50 100 100"><g fill="url(#rp)" stroke="#fff" stroke-opacity=".6" stroke-width=".8"><ellipse rx="21" ry="27" cy="-17" transform="rotate(0)"/><ellipse rx="21" ry="27" cy="-17" transform="rotate(60)"/><ellipse rx="21" ry="27" cy="-17" transform="rotate(120)"/><ellipse rx="21" ry="27" cy="-17" transform="rotate(180)"/><ellipse rx="21" ry="27" cy="-17" transform="rotate(240)"/><ellipse rx="21" ry="27" cy="-17" transform="rotate(300)"/><ellipse rx="15" ry="19" cy="-10" transform="rotate(36)"/><ellipse rx="15" ry="19" cy="-10" transform="rotate(108)"/><ellipse rx="15" ry="19" cy="-10" transform="rotate(180)"/><ellipse rx="15" ry="19" cy="-10" transform="rotate(252)"/><ellipse rx="15" ry="19" cy="-10" transform="rotate(324)"/></g>
+      <circle r="13" fill="url(#rc)"/><path d="M-7-2a8 8 0 1 1 10 6a5 5 0 1 1-6-6a2.5 2.5 0 1 1 3 3" fill="none" stroke="#7a1d8f" stroke-width="2" opacity=".6"/></symbol>
+    <symbol id="leaf" viewBox="0 0 60 30"><path d="M0 15Q30-5 60 15Q30 35 0 15Z" fill="#5dbb86"/><path d="M2 15H56" stroke="#2f7d55"/></symbol>
+  </defs>
+</svg>
+<script src="js/fireworks.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

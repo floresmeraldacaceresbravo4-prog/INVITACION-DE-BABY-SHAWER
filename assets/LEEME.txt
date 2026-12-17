@@ -1,0 +1,5 @@
+Coloca aquí tus archivos con estos nombres exactos:
+  foto.jpg   -> la ecografía
+  papas.jpg  -> la foto de los papás (vertical queda mejor)
+  musica.mp3 -> la canción de fondo
+Mientras no estén, la tarjeta muestra una inicial "V" y funciona sin música.
